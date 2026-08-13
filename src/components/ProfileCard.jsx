@@ -2,28 +2,28 @@
 // · Desenvolvedor Júnior - Empresa A (2 anos)
 // · Desenvolvedor Front-end - Empresa B (3 anos)
 
-const FullName = 'Paulo Henrique Pereira Lontra'
+const FullName = 'Vitor R. Ramos'
 const Profile = {
 
-   role: 'Desenvolvedor meia bomba',
+   role: 'SABOR Desenvolvedor',
    city: 'Barra Bonita',
-   email: 'paulo@paulo.com',
-   age: 14,
+   email: 'vitor@vitor.com',
+   age: 12,
 }
-const skills = ["HTML", "CSS", "JS"]
+const skills = ["HTML", "CSS", "JS", "REACT WEB", "REACT NATIVE", "NODE", "API REST", "MYSQL"]
 const experiences = [
    {
-      company: "Empresa A",
-      position: "Desenvolvedor Júnior",
-      years: 2
+      company: "OTICA VISUAL",
+      position: "Desenvolvedor(a) Independente",
+      years: 0
    },
    {
-      company: " Empresa B",
-      position: "Desenvolvedor Front-end",
-      years: 3
+      company: "MADA VIAGEM",
+      position: "Desenvolvedor(a) Independente",
+      years: 0
    }
 ]
-const languages = ["Inglês", "Espanhol"]
+const languages = ["Inglês", "LINGUA PORTUGUESA BR"]
 const NomeCargos = () => {
 
    return (
